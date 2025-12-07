@@ -1,0 +1,19 @@
+# depslib dependency file v1.0
+1765127196 source:c:\users\vinic\onedrive\documents\github\atividade\designer completo\designer.cpp
+	<iostream>
+	<fstream>
+	<string>
+	"designer.h"
+
+1765127196 c:\users\vinic\onedrive\documents\github\atividade\designer completo\designer.h
+	<string>
+	<vector>
+	"shape.h"
+
+1765127196 c:\users\vinic\onedrive\documents\github\atividade\designer completo\shape.h
+	<iostream>
+
+1765127196 source:c:\users\vinic\onedrive\documents\github\atividade\designer completo\shape.cpp
+	<cmath>
+	"shape.h"
+
